@@ -1,0 +1,288 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout — Ayadi Shop</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D21034',
+        'on-accent': '#FFFFFF',
+        'accent-text': '#B80D2C',
+        'success': '#006233',
+        'on-success': '#FFFFFF',
+        'success-container': '#E3F5E9',
+        'on-success-container': '#00391B',
+        'warning': '#A34800',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF0E0',
+        'on-warning-container': '#5C2600',
+        'light-primary': '#006233',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0D2619',
+        'light-on-primary-container': '#E2EBE5',
+        'light-secondary': '#5A5F62',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE0E4',
+        'light-on-secondary-container': '#171C1F',
+        'light-tertiary': '#D21034',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDAD9',
+        'light-on-tertiary-container': '#680013',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1A1C1D',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DADADB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F6F7',
+        'light-surface-container': '#EEEEEF',
+        'light-surface-container-high': '#E8E8E9',
+        'light-surface-container-highest': '#E2E2E3',
+        'light-on-surface': '#1A1C1D',
+        'light-surface-variant': '#E0E3E5',
+        'light-on-surface-variant': '#444749',
+        'light-outline': '#747779',
+        'light-outline-variant': '#D4D7D9',
+        'light-inverse-surface': '#0D2619',
+        'light-inverse-on-surface': '#F1F5F2',
+        'light-inverse-primary': '#86D89D',
+        'dark-primary': '#86D89D',
+        'dark-on-primary': '#00391B',
+        'dark-primary-container': '#006233',
+        'dark-on-primary-container': '#E2EBE5',
+        'dark-secondary': '#C3C7CA',
+        'dark-on-secondary': '#2C3134',
+        'dark-secondary-container': '#42474A',
+        'dark-on-secondary-container': '#E2E2E3',
+        'dark-tertiary': '#FFB3B2',
+        'dark-on-tertiary': '#680013',
+        'dark-tertiary-container': '#92001F',
+        'dark-on-tertiary-container': '#FFDAD9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121415',
+        'dark-on-background': '#E2E2E3',
+        'dark-surface': '#121415',
+        'dark-surface-dim': '#121415',
+        'dark-surface-bright': '#38393A',
+        'dark-surface-container-lowest': '#0C0E0F',
+        'dark-surface-container-low': '#1A1C1D',
+        'dark-surface-container': '#1E2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333536',
+        'dark-on-surface': '#E2E2E3',
+        'dark-surface-variant': '#444749',
+        'dark-on-surface-variant': '#C4C7C9',
+        'dark-outline': '#8E9193',
+        'dark-outline-variant': '#444749',
+        'dark-inverse-surface': '#E2E2E3',
+        'dark-inverse-on-surface': '#1A1C1D',
+        'dark-inverse-primary': '#006233',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Passion One"', 'sans-serif'],
+        'headline': ['"Passion One"', 'sans-serif'],
+        'title': ['"Sora"', 'sans-serif'],
+        'body': ['"Sora"', 'sans-serif'],
+        'label': ['"Sora"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['52px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['30px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@700&amp;family=Sora:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body data-page="checkout" data-root=".." class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col bg-light-surface">
+
+    <!-- Focused Checkout Header -->
+    <header class="bg-light-surface border-b border-light-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-gutter-lg h-16 flex items-center justify-between">
+        <a href="../index.html" class="font-headline text-headline-lg text-light-primary uppercase">
+          AYADI SHOP
+        </a>
+        <a href="shop.html" class="inline-flex items-center gap-1.5 font-label text-label-md text-light-secondary hover:text-light-primary">
+          <span class="material-symbols-outlined text-[18px]">arrow_back</span>
+          <span>Back to Shop</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1 max-w-[1120px] w-full mx-auto px-gutter-lg py-gutter-xl">
+      <h1 class="font-headline text-headline-lg text-light-on-surface uppercase mb-gutter-xl">Checkout — Cash on Delivery</h1>
+
+      <div id="checkout-main-grid" class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-start">
+        <!-- Delivery Form -->
+        <form id="checkout-form" class="lg:col-span-7 space-y-gutter-lg bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg">
+          <h2 class="font-title text-title-lg text-light-on-surface">Delivery Details</h2>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Full name</span>
+              <input id="checkout-name" type="text" placeholder="e.g. Amine Benali" required class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+
+            <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface">Phone number</span>
+              <div class="relative flex items-center">
+                <span aria-hidden="true" class="material-symbols-outlined text-[18px] text-light-secondary absolute left-3 pointer-events-none">call</span>
+                <input id="checkout-phone" type="tel" placeholder="0550 12 34 56" inputmode="numeric" required class="w-full rounded border border-light-outline-variant bg-light-surface pl-10 pr-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary tabular-nums">
+              </div>
+            </label>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Wilaya</span>
+              <select id="checkout-wilaya" class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="16">16 — Alger (400 DA)</option>
+                <option value="09">09 — Blida (400 DA)</option>
+                <option value="31">31 — Oran (600 DA)</option>
+                <option value="25">25 — Constantine (600 DA)</option>
+                <option value="19">19 — Sétif (600 DA)</option>
+                <option value="06">06 — Béjaïa (600 DA)</option>
+                <option value="15">15 — Tizi Ouzou (600 DA)</option>
+              </select>
+            </label>
+
+            <label class="flex flex-col gap-1.5">
+              <span class="font-label text-label-md text-light-on-surface">Commune / District</span>
+              <input id="checkout-commune" type="text" placeholder="e.g. Hydra, Bab Ezzouar" required class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </label>
+          </div>
+
+          <label class="flex flex-col gap-1.5">
+            <span class="font-label text-label-md text-light-on-surface">Street Address</span>
+            <input id="checkout-address" type="text" placeholder="Building, street name, or landmark" required class="w-full rounded border border-light-outline-variant bg-light-surface px-3.5 py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+          </label>
+
+          <!-- Payment Method (COD Only) -->
+          <div class="pt-gutter-md border-t border-light-outline-variant">
+            <h2 class="font-title text-title-md text-light-on-surface mb-3">Payment Method</h2>
+            <div class="flex items-center gap-gutter-md p-gutter-md rounded border-2 border-light-primary bg-light-surface-container-low">
+              <span class="material-symbols-outlined text-[22px] text-light-primary">local_shipping</span>
+              <div>
+                <p class="font-label text-label-lg text-light-on-surface">Cash on Delivery (COD)</p>
+                <p class="font-body text-body-sm text-light-secondary">Pay in Algerian Dinars (DA) when your order arrives.</p>
+              </div>
+            </div>
+          </div>
+
+          <button id="checkout-submit-btn" type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full rounded-full bg-light-primary text-light-on-primary py-3.5 px-gutter-lg hover:bg-light-primary-container transition-colors duration-state-change">
+            <span id="checkout-submit-text" data-design-text-token="label-lg" class="font-label text-label-lg">Confirm Order — 22,700 DA</span>
+          </button>
+        </form>
+
+        <!-- Order Summary -->
+        <aside class="lg:col-span-5 bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-lg space-y-gutter-md">
+          <h2 class="font-title text-title-lg text-light-on-surface">Order Summary</h2>
+
+          <div id="checkout-items" class="divide-y divide-light-outline-variant"></div>
+
+          <div class="pt-3 border-t border-light-outline-variant space-y-2 font-body text-body-md">
+            <div class="flex justify-between text-light-secondary">
+              <span>Subtotal</span>
+              <span id="checkout-subtotal" class="tabular-nums">22,300 DA</span>
+            </div>
+            <div class="flex justify-between text-light-secondary">
+              <span id="checkout-fee-label">Delivery Fee (16 — Alger)</span>
+              <span id="checkout-fee-val" class="tabular-nums">400 DA</span>
+            </div>
+            <div class="flex justify-between pt-3 border-t border-light-outline-variant font-title text-title-lg text-light-on-surface">
+              <span>Total</span>
+              <span id="checkout-total" class="tabular-nums">22,700 DA</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <!-- Order Confirmation Panel (shown after submit) -->
+      <section id="checkout-success" class="hidden max-w-xl mx-auto bg-light-surface border border-light-outline-variant rounded-md p-gutter-xl text-center space-y-gutter-md">
+        <div class="w-14 h-14 rounded-full bg-success-container text-on-success-container mx-auto flex items-center justify-center">
+          <span class="material-symbols-outlined text-[28px]">check_circle</span>
+        </div>
+        <h2 class="font-headline text-headline-lg text-light-on-surface uppercase">Order Confirmed</h2>
+        <p class="font-body text-body-md text-light-secondary">
+          Thank you for shopping with Ayadi Shop. Our team will call to confirm your Cash on Delivery dispatch within 24 hours.
+        </p>
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded p-gutter-md text-left space-y-1.5 font-body text-body-sm">
+          <div class="flex justify-between"><span class="text-light-secondary">Order Reference</span><span id="success-order-id" class="font-mono text-light-on-surface font-semibold">#AYD-1043</span></div>
+          <div class="flex justify-between"><span class="text-light-secondary">Total Payable (COD)</span><span id="success-order-total" class="font-label text-light-on-surface tabular-nums">0 DA</span></div>
+          <div class="flex justify-between gap-4"><span class="text-light-secondary shrink-0">Destination</span><span id="success-order-dest" class="text-light-on-surface text-right"></span></div>
+        </div>
+        <div class="flex flex-wrap justify-center gap-gutter-md pt-2">
+          <a href="shop.html" class="rounded-full bg-light-primary text-light-on-primary px-6 py-3 font-label text-label-lg hover:bg-light-primary-container">Continue Shopping</a>
+          <a href="../admin/orders.html" class="rounded-full border border-light-outline-variant px-6 py-3 font-label text-label-lg text-light-on-surface hover:border-light-primary">View in Admin Orders</a>
+        </div>
+      </section>
+    </main>
+
+  </div>
+  <script src="../assets/js/app.js"></script>
+</body></html>

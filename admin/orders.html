@@ -1,0 +1,263 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orders Management — Ayadi Shop Admin</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D21034',
+        'on-accent': '#FFFFFF',
+        'accent-text': '#B80D2C',
+        'success': '#006233',
+        'on-success': '#FFFFFF',
+        'success-container': '#E3F5E9',
+        'on-success-container': '#00391B',
+        'warning': '#A34800',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FFF0E0',
+        'on-warning-container': '#5C2600',
+        'light-primary': '#006233',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#0D2619',
+        'light-on-primary-container': '#E2EBE5',
+        'light-secondary': '#5A5F62',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DCE0E4',
+        'light-on-secondary-container': '#171C1F',
+        'light-tertiary': '#D21034',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDAD9',
+        'light-on-tertiary-container': '#680013',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFFFFF',
+        'light-on-background': '#1A1C1D',
+        'light-surface': '#FFFFFF',
+        'light-surface-dim': '#DADADB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F6F7',
+        'light-surface-container': '#EEEEEF',
+        'light-surface-container-high': '#E8E8E9',
+        'light-surface-container-highest': '#E2E2E3',
+        'light-on-surface': '#1A1C1D',
+        'light-surface-variant': '#E0E3E5',
+        'light-on-surface-variant': '#444749',
+        'light-outline': '#747779',
+        'light-outline-variant': '#D4D7D9',
+        'light-inverse-surface': '#0D2619',
+        'light-inverse-on-surface': '#F1F5F2',
+        'light-inverse-primary': '#86D89D',
+        'dark-primary': '#86D89D',
+        'dark-on-primary': '#00391B',
+        'dark-primary-container': '#006233',
+        'dark-on-primary-container': '#E2EBE5',
+        'dark-secondary': '#C3C7CA',
+        'dark-on-secondary': '#2C3134',
+        'dark-secondary-container': '#42474A',
+        'dark-on-secondary-container': '#E2E2E3',
+        'dark-tertiary': '#FFB3B2',
+        'dark-on-tertiary': '#680013',
+        'dark-tertiary-container': '#92001F',
+        'dark-on-tertiary-container': '#FFDAD9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121415',
+        'dark-on-background': '#E2E2E3',
+        'dark-surface': '#121415',
+        'dark-surface-dim': '#121415',
+        'dark-surface-bright': '#38393A',
+        'dark-surface-container-lowest': '#0C0E0F',
+        'dark-surface-container-low': '#1A1C1D',
+        'dark-surface-container': '#1E2021',
+        'dark-surface-container-high': '#282A2B',
+        'dark-surface-container-highest': '#333536',
+        'dark-on-surface': '#E2E2E3',
+        'dark-surface-variant': '#444749',
+        'dark-on-surface-variant': '#C4C7C9',
+        'dark-outline': '#8E9193',
+        'dark-outline-variant': '#444749',
+        'dark-inverse-surface': '#E2E2E3',
+        'dark-inverse-on-surface': '#1A1C1D',
+        'dark-inverse-primary': '#006233',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Passion One"', 'sans-serif'],
+        'headline': ['"Passion One"', 'sans-serif'],
+        'title': ['"Sora"', 'sans-serif'],
+        'body': ['"Sora"', 'sans-serif'],
+        'label': ['"Sora"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['72px', { lineHeight: '68px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['52px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['30px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Passion+One:wght@700&amp;family=Sora:wght@400;600;700&amp;family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body data-page="admin-orders" data-root=".." class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex bg-light-surface-container-low">
+
+    <!-- Fixed Admin Sidebar -->
+    <aside id="admin-sidebar" class="hidden lg:flex w-60 min-h-screen flex-col bg-light-surface border-r border-light-outline-variant shrink-0">
+      <div class="h-16 px-gutter-lg border-b border-light-outline-variant flex items-center justify-between">
+        <a href="../index.html" class="font-headline text-headline-md text-light-primary uppercase">AYADI SHOP</a>
+        <span class="px-2 py-0.5 rounded-sm bg-light-surface-container text-light-secondary font-label text-label-sm uppercase">Admin</span>
+      </div>
+
+      <nav aria-label="Admin navigation" class="flex-1 p-gutter-md space-y-1">
+        <a href="dashboard.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-secondary hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md">
+          <span class="material-symbols-outlined text-[20px]">dashboard</span>
+          <span>Dashboard</span>
+        </a>
+        <a href="products.html" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-secondary hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md">
+          <span class="material-symbols-outlined text-[20px]">inventory_2</span>
+          <span>Products</span>
+        </a>
+        <a href="#categories" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-secondary hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md">
+          <span class="material-symbols-outlined text-[20px]">category</span>
+          <span>Categories</span>
+        </a>
+        <a href="orders.html" class="flex items-center gap-3 px-3 py-2.5 rounded bg-light-primary text-light-on-primary font-label text-label-md">
+          <span class="material-symbols-outlined text-[20px]">local_shipping</span>
+          <span>Orders</span>
+        </a>
+        <a href="#customers" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-secondary hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md">
+          <span class="material-symbols-outlined text-[20px]">group</span>
+          <span>Customers</span>
+        </a>
+        <a href="#settings" class="flex items-center gap-3 px-3 py-2.5 rounded text-light-secondary hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md">
+          <span class="material-symbols-outlined text-[20px]">settings</span>
+          <span>Settings</span>
+        </a>
+      </nav>
+
+      <div class="p-gutter-md border-t border-light-outline-variant space-y-1">
+        <a href="../index.html" class="flex items-center gap-3 px-3 py-2 rounded text-light-secondary hover:bg-light-surface-container-low hover:text-light-on-surface font-label text-label-md">
+          <span class="material-symbols-outlined text-[20px]">storefront</span>
+          <span>View Storefront</span>
+        </a>
+        <a href="#logout" class="flex items-center gap-3 px-3 py-2 rounded text-light-secondary hover:bg-light-surface-container-low hover:text-light-error font-label text-label-md">
+          <span class="material-symbols-outlined text-[20px]">logout</span>
+          <span>Logout</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="h-16 bg-light-surface border-b border-light-outline-variant px-gutter-lg flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <button id="admin-mobile-menu-btn" type="button" aria-label="Toggle sidebar" class="lg:hidden w-9 h-9 rounded-full inline-flex items-center justify-center hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[20px]">menu</span>
+          </button>
+          <h1 class="font-title text-title-lg text-light-on-surface">Orders Management</h1>
+        </div>
+        <div class="flex items-center gap-gutter-md">
+          <button id="admin-notif-btn" type="button" aria-label="Notifications" class="relative w-10 h-10 rounded-full inline-flex items-center justify-center text-light-on-surface hover:bg-light-surface-container-low">
+            <span class="material-symbols-outlined text-[20px]">notifications</span>
+            <span class="absolute top-2 right-2 w-2 h-2 rounded-full bg-accent"></span>
+          </button>
+          <div class="flex items-center gap-2.5 pl-3 border-l border-light-outline-variant">
+            <div class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-sm">WA</div>
+            <div class="hidden sm:block">
+              <p class="font-label text-label-md text-light-on-surface">Walid Ayadi</p>
+              <p class="font-body text-body-sm text-light-secondary">Store Owner</p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-lg grid grid-cols-1 xl:grid-cols-12 gap-gutter-lg items-start max-w-[1320px] w-full mx-auto">
+        <!-- Orders Table Column -->
+        <div class="xl:col-span-8 space-y-gutter-md">
+          <div id="orders-filter-tabs" class="flex flex-wrap items-center gap-2"></div>
+
+          <div class="bg-light-surface border border-light-outline-variant rounded-md overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead>
+                <tr class="border-b border-light-outline-variant bg-light-surface-container-low">
+                  <th scope="col" class="py-3 px-4 font-label text-label-md text-light-on-surface-variant">Order ID</th>
+                  <th scope="col" class="py-3 px-4 font-label text-label-md text-light-on-surface-variant">Customer</th>
+                  <th scope="col" class="py-3 px-4 font-label text-label-md text-light-on-surface-variant">Phone</th>
+                  <th scope="col" class="py-3 px-4 font-label text-label-md text-light-on-surface-variant">Total</th>
+                  <th scope="col" class="py-3 px-4 font-label text-label-md text-light-on-surface-variant">Status</th>
+                  <th scope="col" class="py-3 px-4 font-label text-label-md text-light-on-surface-variant text-right">Details</th>
+                </tr>
+              </thead>
+              <tbody id="orders-table-body" class="divide-y divide-light-outline-variant"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Order Details Side Panel -->
+        <aside id="order-detail-panel" class="xl:col-span-4 bg-light-surface border border-light-outline-variant rounded-md p-gutter-lg space-y-gutter-md"></aside>
+      </main>
+    </div>
+
+  </div>
+  <script src="../assets/js/app.js"></script>
+</body></html>
